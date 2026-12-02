@@ -1708,23 +1708,6 @@ input, select, textarea {
 
 object-fit: cover;
 
-
-
-/* Artist Page */
-
-#header .content h1 {
-    letter-spacing: 0.12em;
-}
-
-#main article h3 {
-    margin-top: 2em;
-}
-
-#footer a {
-    border-bottom: none;
-}
-
-
 /* =========================================
    WEIRD RENAISSANCE CUSTOM STYLES
 ========================================= */
