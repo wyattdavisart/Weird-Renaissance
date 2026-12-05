@@ -1800,3 +1800,22 @@ object-fit: cover;
     }
 
 }
+
+/* Desktop Background */
+body {
+    background-image: url("../../images/wr_background.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Mobile Background */
+@media screen and (max-width: 736px) {
+    body {
+        background-image: url("../../images/wr_background_vertical.gif");
+        background-size: cover;
+        background-position: center;
+        background-attachment: scroll;
+    }
+}
