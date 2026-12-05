@@ -1150,21 +1150,29 @@ input, select, textarea {
 		}
 
 		#bg:after {
-			-moz-transform: scale(1.125);
-			-webkit-transform: scale(1.125);
-			-ms-transform: scale(1.125);
-			transform: scale(1.125);
-			-moz-transition: -moz-transform 0.325s ease-in-out, -moz-filter 0.325s ease-in-out;
-			-webkit-transition: -webkit-transform 0.325s ease-in-out, -webkit-filter 0.325s ease-in-out;
-			-ms-transition: -ms-transform 0.325s ease-in-out, -ms-filter 0.325s ease-in-out;
-			transition: transform 0.325s ease-in-out, filter 0.325s ease-in-out;
-			background-image: url("../../images/bg.jpg");
-			background-position: center;
-			background-size: cover;
-			background-repeat: no-repeat;
-			z-index: 1;
-		}
+    -moz-transform: scale(1.125);
+    -webkit-transform: scale(1.125);
+    -ms-transform: scale(1.125);
+    transform: scale(1.125);
+    -moz-transition: -moz-transform 0.325s ease-in-out, -moz-filter 0.325s ease-in-out;
+    -webkit-transition: -webkit-transform 0.325s ease-in-out, -webkit-filter 0.325s ease-in-out;
+    -ms-transition: -ms-transform 0.325s ease-in-out, -ms-filter 0.325s ease-in-out;
+    transition: transform 0.325s ease-in-out, filter 0.325s ease-in-out;
+    background-image: url("../../images/wr_background.gif");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: 1;
+}
 
+
+@media screen and (max-width: 736px) {
+    #bg:after {
+        background-image: url("../../images/wr_background_vertical.gif");
+        background-position: center;
+        background-size: cover;
+    }
+}
 		body.is-article-visible #bg:after {
 			-moz-transform: scale(1.0825);
 			-webkit-transform: scale(1.0825);
@@ -1660,52 +1668,6 @@ input, select, textarea {
 			opacity: 0;
 		}
 
-
-.work-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1em;
-    margin: 2em auto;
-}
-
-.artist-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 1.5em;
-    margin: 2em auto;
-    width: 100%;
-}
-
-.artist {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    text-decoration: none;
-    border-bottom: none;
-}
-
-   .artist-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-}
-}
-
-
-@media screen and (max-width: 600px) {
-    .artist-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 2em 1em;
-    }
-
-    .artist-image {
-        width: 110px;
-        height: 110px;
-    }
-}
-
 object-fit: cover;
 
 /* =========================================
@@ -1799,23 +1761,4 @@ object-fit: cover;
         grid-template-columns: 1fr;
     }
 
-}
-
-/* Desktop Background */
-body {
-    background-image: url("../../images/wr_background.gif");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-}
-
-/* Mobile Background */
-@media screen and (max-width: 736px) {
-    body {
-        background-image: url("../../images/wr_background_vertical.gif");
-        background-size: cover;
-        background-position: center;
-        background-attachment: scroll;
-    }
 }
